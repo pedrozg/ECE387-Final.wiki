@@ -2,7 +2,8 @@ Welcome to the ECE387-Final wiki!
 
 
 
-Design Philosophy
+**Design Philosophy**
+
 My design for the gymnasium is dedicating to record and track the time that people had worked out.
 
 
@@ -10,7 +11,8 @@ My design for the gymnasium is dedicating to record and track the time that peop
 
 
 
- Design Diary
+** Design Diary**
+
            Day 1
   I need to know how the BarCode scanner works. I read through the user manual, and searching through google. There were nothing found about this type of Scanner for wiring and coding; However, by looking up the user manual, I know how to turn off that annoying buzzer on the scanner.
            
