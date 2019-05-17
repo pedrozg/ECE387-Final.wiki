@@ -1,13 +1,13 @@
 
-      **Day 1**
+**Day 1**
   I need to know how the BarCode scanner works. I read through the user manual, and searching through google. There were nothing found about this type of Scanner for wiring and coding; However, by looking up the user manual, I know how to turn off that annoying buzzer on the scanner.
            
 
-     **Day  5**
+**Day 5**
   By search the TXD and RXD pin online, I realized that I need to use "Serial" port to read the data from the scanner. I tried to wire the pin on Arduino UNO digital pin 0 and 1, the only serial port. I don't know why but it seems have some conflict with board and I can not upload it. I guess I need to use Arduino Mega, Cause it have 4 serial port.
 
 
-          **Day  N**
+**Day  N**
   Finally, it's worked on Arduino Mega. Now I need to learn how the QR function. From the serial port reading, it seems the feedback data is consist with a group of number and the amount of those number is decided by the length of String that you put in the QR code. The QR code won't just pop out from the air, and I need build an app for it.
 
 
