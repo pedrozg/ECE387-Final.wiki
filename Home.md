@@ -1,10 +1,18 @@
 Welcome to the ECE387-Final wiki!
 
 
-
 **Design Philosophy**
 
-My design for the gymnasium is dedicating to record and track the time that people had worked out.
+My design for the gymnasium is dedicating to record and track the time that people had worked out. Recording the time and store those time in local memory. The Leader board is available, and that would be the great motivation for people to keep work out.
+
+
+**Component**
+
+BarCode Scanner
+Arduino Mega 2560
+Membrane switch
+I2C LCD
+Android Device(For APP)
 
 
 
