@@ -1,3 +1,5 @@
 Since the Scanner turn the QR code into a group of integer and transmit them through Serial port 3. I can use the Serial3.read() command to get those integer. The group of numbers consist with string in ASCII form and end with 13 as carriage return.
+
 To store the QR code, I use EEPROM library without any tutorial to store the QR data number by number. The best part about using EEPROM for storage is the data would not perish as the Arduino shut down. The downside about the EEPROM is that the data inside the memory are not very convenience to clear or change. The Arduino Mega have 4kb memory which can save multiple user information to make a "work out leader-board"
+
 The work out time was also record in the EEPROM. The overall format for storage is "Name+13(Carriage return)+time". Time count function was done by using time library. I can not guarantee that the time count was not 100% accurate, but it seems okay when I run few 20min test on it. 
