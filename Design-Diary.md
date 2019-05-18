@@ -11,17 +11,17 @@
   Finally, it's worked on Arduino Mega. Now I need to learn how the QR function. From the serial port reading, it seems the feedback data is consist with a group of number and the amount of those number is decided by the length of String that you put in the QR code. The QR code won't just pop out from the air, and I need build an app for it.
 
 
-            **Day  M**
+**Day  M**
   Looking for tutorial to build a QR code generate app bugs me for a while. It took me a few moment to realize that there are two language for coding Android Studio, Kotlin and Java. Many of the tutorials are using kotlin and I was using java, so if I try to use some of their code, it would cause some problem. I should learn how to convert kotlin to java
 
-           **Day M+1**
+**Day M+1**
   Well, I got the the app done and improve the UI for little bit. Heading back to the Arduino now .
 
 
-          **Day M+3**
+**Day M+3**
   Figure out how to use EEPROM to store some short message like QR code and time on the Arduino. EEPROM is like a Array for message storage,but unlike the array in java, one slot can only store a 0-256 number. It's really giving me a hard time to access it and store the message.
 
-         **Day M+4**
+**Day M+4**
   Since the pattern of the QR code is "(int)Char+ 13(carriage return)", I can store the time that user had worked out after the carriage return. The "char to int" and "loop for UI" had cause many bugs. Need sometime to debug it.
 
 
