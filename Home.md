@@ -33,9 +33,11 @@ My design for the gymnasium is dedicating to record and track the time that peop
 [https://youtu.be/5PDSWpENjK4](https://youtu.be/5PDSWpENjK4)
 
 **Library Used**
-Keypad	
-LiquidCrystal_I2C
-EEPROM
+* Keypad	
+
+* LiquidCrystal_I2C
+
+* EEPROM
 
 
 
