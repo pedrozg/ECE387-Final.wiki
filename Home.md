@@ -9,14 +9,12 @@ My design for the gymnasium is dedicating to record and track the time that peop
 **Component**
 
 BarCode Scanner
-
 Arduino Mega 2560
-
 Membrane switch
-
 I2C LCD
-
 Android Device(For APP)
+
+
 
 
 
