@@ -21,13 +21,13 @@ My design for the gymnasium is dedicating to record and track the time that peop
 
 **Estimate Cost**
 
-*LCD Screen & Membrane switch   ------5 USD
+* LCD Screen & Membrane switch   ------5 USD
 
-*Arduino Mega 2560    -----30 USD
+* Arduino Mega 2560    -----30 USD
 
-*Scanner Module    -----40 USD
+* Scanner Module    -----40 USD
 
-*Miscellaneous    -----2 USD
+* Miscellaneous    -----2 USD
 
 
 
