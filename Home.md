@@ -8,11 +8,27 @@ My design for the gymnasium is dedicating to record and track the time that peop
 
 **Component**
 
-BarCode Scanner
-Arduino Mega 2560
-Membrane switch
-I2C LCD
-Android Device(For APP)
+* BarCode Scanner
+
+* Arduino Mega 2560
+
+* Membrane switch
+
+* I2C LCD
+
+* Android Device(For APP)
+
+
+**Estimate Cost**
+
+*LCD Screen & Membrane switch   ------5 USD
+
+*Arduino Mega 2560    -----30 USD
+
+*Scanner Module    -----40 USD
+
+*Miscellaneous    -----2 USD
+
 
 
 
