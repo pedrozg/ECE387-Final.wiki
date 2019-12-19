@@ -16,6 +16,8 @@ My design for the gymnasium is dedicating to record and track the time that peop
 
 * I2C LCD
 
+* GPS module NEO-6M
+
 * Android Device(For APP)
 
 
